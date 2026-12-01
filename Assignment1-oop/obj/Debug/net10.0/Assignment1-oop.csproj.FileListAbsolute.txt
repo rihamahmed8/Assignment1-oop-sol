@@ -1,0 +1,15 @@
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\bin\Debug\net10.0\Assignment1-oop.exe
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\bin\Debug\net10.0\Assignment1-oop.deps.json
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\bin\Debug\net10.0\Assignment1-oop.runtimeconfig.json
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\bin\Debug\net10.0\Assignment1-oop.dll
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\bin\Debug\net10.0\Assignment1-oop.pdb
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\Assignment1-oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\Assignment1-oop.AssemblyInfoInputs.cache
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\Assignment1-oop.AssemblyInfo.cs
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\Assignment1-oop.csproj.CoreCompileInputs.cache
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\Assignment1-oop.dll
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\refint\Assignment1-oop.dll
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\Assignment1-oop.pdb
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\Assignment1-oop.genruntimeconfig.cache
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\ref\Assignment1-oop.dll
+C:\Users\reham\source\repos\Assignment1-oop-sol\Assignment1-oop\obj\Debug\net10.0\Assignme.D8906581.Up2Date
